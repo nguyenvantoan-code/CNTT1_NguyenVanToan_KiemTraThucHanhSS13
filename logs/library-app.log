@@ -1,0 +1,7 @@
+2026-06-15 07:37:48 [INFO] [com.example.library.BookControllerTest] - Starting BookControllerTest using Java 17.0.12 with PID 23008 (started by Toan in D:\MiniProject\base-project-ss13)
+2026-06-15 07:37:48 [DEBUG] [com.example.library.BookControllerTest] - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-15 07:37:48 [INFO] [com.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+2026-06-15 07:37:50 [INFO] [org.springframework.boot.test.mock.web.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+2026-06-15 07:37:50 [INFO] [org.springframework.test.web.servlet.TestDispatcherServlet] - Initializing Servlet ''
+2026-06-15 07:37:50 [INFO] [org.springframework.test.web.servlet.TestDispatcherServlet] - Completed initialization in 1 ms
+2026-06-15 07:37:50 [INFO] [com.example.library.BookControllerTest] - Started BookControllerTest in 2.025 seconds (process running for 2.831)
